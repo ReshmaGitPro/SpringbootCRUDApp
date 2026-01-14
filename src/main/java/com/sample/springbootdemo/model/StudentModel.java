@@ -1,9 +1,20 @@
 package com.sample.springbootdemo.model;
 
+import jakarta.persistence.*;
+
+@Entity
+@Table (name = "student_detail")
+
 public class StudentModel {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id")
     private Integer studentId;
+    @Column(name = "name")
     private String studentName;
+    @Column(name = "age")
     private Integer studentAge;
+    @Column(name = "place")
     private String studentPlace;
 
     public StudentModel() {
